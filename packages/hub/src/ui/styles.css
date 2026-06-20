@@ -1,0 +1,214 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f6f7f9;
+  color: #1f2937;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.hub-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 248px 1fr;
+}
+
+.hub-sidebar {
+  background: #101827;
+  color: #eef2ff;
+  padding: 18px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.hub-logo {
+  font-size: 22px;
+  font-weight: 750;
+  padding: 4px 8px;
+}
+
+.hub-sidebar nav {
+  display: grid;
+  gap: 4px;
+}
+
+.hub-sidebar nav a {
+  border-radius: 7px;
+  color: #cbd5e1;
+  padding: 9px 10px;
+}
+
+.hub-sidebar nav a.active,
+.hub-sidebar nav a:hover {
+  background: #273449;
+  color: #fff;
+}
+
+.hub-main {
+  min-width: 0;
+}
+
+.hub-home {
+  padding: 24px;
+  display: grid;
+  gap: 26px;
+}
+
+.hub-home-header,
+.hub-app-header {
+  background: #fff;
+  border: 1px solid #dfe3ea;
+  border-radius: 8px;
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+
+.hub-home-header p,
+.hub-app-header p {
+  margin: 0;
+  color: #667085;
+  font-size: 13px;
+}
+
+.hub-home-header h1,
+.hub-app-header h1 {
+  margin: 3px 0 0;
+  font-size: 28px;
+}
+
+.hub-home-header span {
+  border: 1px solid #dfe3ea;
+  border-radius: 999px;
+  padding: 7px 11px;
+  color: #475467;
+  background: #f8fafc;
+}
+
+.hub-category {
+  display: grid;
+  gap: 10px;
+}
+
+.hub-category h2 {
+  margin: 0;
+  font-size: 15px;
+  color: #475467;
+}
+
+.hub-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.hub-card {
+  min-height: 214px;
+  background: #fff;
+  border: 1px solid #dfe3ea;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.hub-card:hover {
+  border-color: #5b6ee1;
+  box-shadow: 0 8px 22px rgb(16 24 40 / 8%);
+}
+
+.hub-card span {
+  color: #667085;
+  font-size: 12px;
+}
+
+.hub-card h3 {
+  margin: 5px 0 7px;
+  font-size: 20px;
+}
+
+.hub-card p {
+  margin: 0;
+  color: #475467;
+  line-height: 1.45;
+}
+
+.hub-card ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hub-card li {
+  background: #eef2ff;
+  color: #3447b6;
+  border-radius: 999px;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+.hub-app-view {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.hub-app-header {
+  border-radius: 0;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+}
+
+.hub-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+}
+
+.hub-header-actions code,
+.hub-header-actions a {
+  border: 1px solid #dfe3ea;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: #344054;
+  padding: 7px 10px;
+}
+
+.hub-embedded-app {
+  min-width: 0;
+  min-height: 0;
+}
+
+@media (max-width: 820px) {
+  .hub-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .hub-home-header,
+  .hub-app-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .hub-header-actions {
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,288 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1f1f24;
+  background: #f7f7f8;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.linear-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 248px 1fr;
+}
+
+.linear-sidebar {
+  background: #111113;
+  color: #f4f4f5;
+  padding: 18px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.linear-brand {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.linear-sidebar section {
+  display: grid;
+  gap: 5px;
+}
+
+.linear-sidebar h2 {
+  color: #a1a1aa;
+  font-size: 12px;
+  margin: 0 0 4px;
+  text-transform: uppercase;
+}
+
+.linear-sidebar button {
+  display: flex;
+  justify-content: space-between;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #d4d4d8;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.linear-sidebar button.active,
+.linear-sidebar button:hover {
+  background: #27272a;
+  color: #fff;
+}
+
+.linear-project {
+  color: #d4d4d8;
+  padding: 7px 10px;
+  font-size: 14px;
+}
+
+.linear-reset {
+  margin-top: auto;
+}
+
+.linear-main {
+  min-width: 0;
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  gap: 14px;
+  padding: 18px;
+}
+
+.linear-header,
+.linear-create,
+.linear-detail {
+  background: #fff;
+  border: 1px solid #e4e4e7;
+  border-radius: 8px;
+}
+
+.linear-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  align-items: center;
+}
+
+.linear-header p,
+.linear-detail header p {
+  margin: 0;
+  color: #71717a;
+  font-size: 13px;
+}
+
+.linear-header h1,
+.linear-detail h2 {
+  margin: 2px 0 0;
+  font-size: 22px;
+}
+
+.linear-header input,
+.linear-create input,
+.linear-comments input {
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  padding: 9px 11px;
+}
+
+.linear-create {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  padding: 12px;
+}
+
+.linear-create button,
+.linear-comments button {
+  border: 1px solid #5e6ad2;
+  background: #5e6ad2;
+  color: #fff;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.linear-workspace {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr minmax(320px, 430px);
+  gap: 14px;
+}
+
+.linear-board {
+  min-width: 0;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(230px, 1fr);
+  gap: 12px;
+  overflow: auto;
+}
+
+.linear-column {
+  background: #fff;
+  border: 1px solid #e4e4e7;
+  border-radius: 8px;
+  padding: 10px;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+
+.linear-column h2 {
+  margin: 0 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+}
+
+.linear-column h2 span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.linear-column button {
+  border: 1px solid #e4e4e7;
+  border-radius: 8px;
+  background: #fff;
+  padding: 10px;
+  display: grid;
+  gap: 5px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.linear-column button.selected {
+  border-color: #5e6ad2;
+  background: #f1f2ff;
+}
+
+.linear-column small {
+  color: #71717a;
+}
+
+.linear-detail {
+  padding: 16px;
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+
+.linear-detail textarea {
+  width: 100%;
+  min-height: 120px;
+  border: 1px solid #e4e4e7;
+  border-radius: 8px;
+  padding: 10px;
+  resize: vertical;
+}
+
+.linear-fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.linear-fields label {
+  display: grid;
+  gap: 5px;
+  color: #71717a;
+  font-size: 12px;
+}
+
+.linear-fields select {
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  padding: 8px 10px;
+  color: #1f1f24;
+}
+
+.linear-archive {
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  background: #fff;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.linear-comments {
+  border-top: 1px solid #e4e4e7;
+  padding-top: 12px;
+  display: grid;
+  gap: 9px;
+}
+
+.linear-comments h3 {
+  margin: 0;
+}
+
+.linear-comments article {
+  background: #f7f7f8;
+  border-radius: 6px;
+  padding: 9px;
+}
+
+.linear-comments p {
+  margin: 4px 0 0;
+}
+
+.linear-comments form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.linear-empty {
+  min-height: 260px;
+  display: grid;
+  place-items: center;
+  color: #71717a;
+}
+
+@media (max-width: 920px) {
+  .linear-shell,
+  .linear-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .linear-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

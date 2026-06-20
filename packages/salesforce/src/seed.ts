@@ -1,0 +1,180 @@
+import type { Account, Contact, Lead, Note, Opportunity, SalesforceSeed, SalesforceUser, Task } from "./types";
+
+export const demoUser: SalesforceUser = {
+  Id: "005000000000001AAA",
+  Username: "agent@example.com",
+  Email: "agent@example.com",
+  Name: "Agent User",
+  TimeZoneSidKey: "America/Los_Angeles",
+};
+
+export const demoAccounts: Account[] = [
+  {
+    Id: "001000000000101AAA",
+    attributes: { type: "Account", url: "/services/data/v61.0/sobjects/Account/001000000000101AAA" },
+    CreatedDate: "2026-06-01T15:00:00.000Z",
+    LastModifiedDate: "2026-06-01T15:00:00.000Z",
+    OwnerId: demoUser.Id,
+    IsDeleted: false,
+    Name: "Acme Robotics",
+    Website: "https://acme.example.com",
+    Phone: "+1 415 555 0101",
+    Industry: "Manufacturing",
+    Type: "Customer - Direct",
+    BillingCity: "San Francisco",
+    BillingState: "CA",
+    BillingCountry: "USA",
+    AnnualRevenue: 12000000,
+    NumberOfEmployees: 240,
+  },
+  {
+    Id: "001000000000102AAA",
+    attributes: { type: "Account", url: "/services/data/v61.0/sobjects/Account/001000000000102AAA" },
+    CreatedDate: "2026-06-01T15:00:00.000Z",
+    LastModifiedDate: "2026-06-01T15:00:00.000Z",
+    OwnerId: demoUser.Id,
+    IsDeleted: false,
+    Name: "Northwind Analytics",
+    Website: "https://northwind.example.com",
+    Phone: "+1 212 555 0102",
+    Industry: "Technology",
+    Type: "Prospect",
+    BillingCity: "New York",
+    BillingState: "NY",
+    BillingCountry: "USA",
+    AnnualRevenue: 6200000,
+    NumberOfEmployees: 90,
+  },
+];
+
+export const demoContacts: Contact[] = [
+  {
+    Id: "003000000000101AAA",
+    attributes: { type: "Contact", url: "/services/data/v61.0/sobjects/Contact/003000000000101AAA" },
+    CreatedDate: "2026-06-01T15:00:00.000Z",
+    LastModifiedDate: "2026-06-01T15:00:00.000Z",
+    OwnerId: demoUser.Id,
+    IsDeleted: false,
+    FirstName: "Morgan",
+    LastName: "Chen",
+    Name: "Morgan Chen",
+    Email: "morgan.chen@acme.example.com",
+    Phone: "+1 415 555 0111",
+    Title: "VP Operations",
+    AccountId: "001000000000101AAA",
+  },
+  {
+    Id: "003000000000102AAA",
+    attributes: { type: "Contact", url: "/services/data/v61.0/sobjects/Contact/003000000000102AAA" },
+    CreatedDate: "2026-06-01T15:00:00.000Z",
+    LastModifiedDate: "2026-06-01T15:00:00.000Z",
+    OwnerId: demoUser.Id,
+    IsDeleted: false,
+    FirstName: "Priya",
+    LastName: "Raman",
+    Name: "Priya Raman",
+    Email: "priya@northwind.example.com",
+    Phone: "+1 212 555 0112",
+    Title: "CFO",
+    AccountId: "001000000000102AAA",
+  },
+];
+
+export const demoLeads: Lead[] = [
+  {
+    Id: "00Q000000000101AAA",
+    attributes: { type: "Lead", url: "/services/data/v61.0/sobjects/Lead/00Q000000000101AAA" },
+    CreatedDate: "2026-06-01T15:00:00.000Z",
+    LastModifiedDate: "2026-06-01T15:00:00.000Z",
+    OwnerId: demoUser.Id,
+    IsDeleted: false,
+    FirstName: "Elena",
+    LastName: "Torres",
+    Name: "Elena Torres",
+    Company: "Beacon Health",
+    Email: "elena@beacon.example.com",
+    Phone: "+1 650 555 0140",
+    Title: "Head of Procurement",
+    Status: "Working - Contacted",
+    LeadSource: "Web",
+    Rating: "Hot",
+    IsConverted: false,
+  },
+];
+
+export const demoOpportunities: Opportunity[] = [
+  {
+    Id: "006000000000101AAA",
+    attributes: { type: "Opportunity", url: "/services/data/v61.0/sobjects/Opportunity/006000000000101AAA" },
+    CreatedDate: "2026-06-01T15:00:00.000Z",
+    LastModifiedDate: "2026-06-01T15:00:00.000Z",
+    OwnerId: demoUser.Id,
+    IsDeleted: false,
+    Name: "Acme Robotics Expansion",
+    AccountId: "001000000000101AAA",
+    StageName: "Proposal/Price Quote",
+    CloseDate: "2026-06-30",
+    Amount: 180000,
+    Probability: 75,
+    NextStep: "Send revised quote",
+  },
+  {
+    Id: "006000000000102AAA",
+    attributes: { type: "Opportunity", url: "/services/data/v61.0/sobjects/Opportunity/006000000000102AAA" },
+    CreatedDate: "2026-06-01T15:00:00.000Z",
+    LastModifiedDate: "2026-06-01T15:00:00.000Z",
+    OwnerId: demoUser.Id,
+    IsDeleted: false,
+    Name: "Northwind Pilot",
+    AccountId: "001000000000102AAA",
+    StageName: "Qualification",
+    CloseDate: "2026-07-15",
+    Amount: 45000,
+    Probability: 20,
+    NextStep: "Confirm success criteria",
+  },
+];
+
+export const demoTasks: Task[] = [
+  {
+    Id: "00T000000000101AAA",
+    attributes: { type: "Task", url: "/services/data/v61.0/sobjects/Task/00T000000000101AAA" },
+    CreatedDate: "2026-06-01T15:00:00.000Z",
+    LastModifiedDate: "2026-06-01T15:00:00.000Z",
+    OwnerId: demoUser.Id,
+    IsDeleted: false,
+    Subject: "Follow up on Acme quote",
+    Status: "Not Started",
+    Priority: "High",
+    ActivityDate: "2026-06-03",
+    WhoId: "003000000000101AAA",
+    WhatId: "006000000000101AAA",
+  },
+];
+
+export const demoNotes: Note[] = [
+  {
+    Id: "002000000000101AAA",
+    attributes: { type: "Note", url: "/services/data/v61.0/sobjects/Note/002000000000101AAA" },
+    CreatedDate: "2026-06-01T15:00:00.000Z",
+    LastModifiedDate: "2026-06-01T15:00:00.000Z",
+    OwnerId: demoUser.Id,
+    IsDeleted: false,
+    Title: "Buying committee",
+    Body: "Morgan owns operations, finance review required before signature.",
+    ParentId: "001000000000101AAA",
+  },
+];
+
+export const demoSeed: SalesforceSeed = {
+  users: [demoUser],
+  currentUserId: demoUser.Id,
+  records: {
+    Account: demoAccounts,
+    Contact: demoContacts,
+    Lead: demoLeads,
+    Opportunity: demoOpportunities,
+    Task: demoTasks,
+    Note: demoNotes,
+  },
+};

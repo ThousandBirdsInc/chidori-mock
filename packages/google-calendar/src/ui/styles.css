@@ -1,0 +1,302 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #202124;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.gcal-shell {
+  display: grid;
+  grid-template-columns: 264px 1fr;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.gcal-sidebar {
+  border-right: 1px solid #dadce0;
+  padding: 18px 16px;
+}
+
+.gcal-brand {
+  font-size: 22px;
+  margin-bottom: 24px;
+}
+
+.gcal-primary-button {
+  background: #1a73e8;
+  border: 1px solid #1a73e8;
+  color: #fff;
+  border-radius: 6px;
+  padding: 9px 14px;
+  cursor: pointer;
+}
+
+.gcal-sidebar-section {
+  margin-top: 26px;
+}
+
+.gcal-sidebar-section h2 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5f6368;
+  margin: 0 0 12px;
+}
+
+.gcal-calendar-toggle {
+  display: grid;
+  grid-template-columns: 18px 14px 1fr;
+  align-items: center;
+  gap: 9px;
+  min-height: 32px;
+  font-size: 14px;
+}
+
+.gcal-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.gcal-user {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #5f6368;
+}
+
+.gcal-main {
+  min-width: 0;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.gcal-toolbar {
+  min-height: 64px;
+  border-bottom: 1px solid #dadce0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 18px;
+}
+
+.gcal-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gcal-nav h1 {
+  margin: 0 0 0 10px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.gcal-toolbar button,
+.gcal-sidebar-section button,
+.gcal-dialog button {
+  border: 1px solid #dadce0;
+  background: #fff;
+  border-radius: 6px;
+  padding: 7px 11px;
+  cursor: pointer;
+}
+
+.gcal-segmented {
+  display: flex;
+  border: 1px solid #dadce0;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.gcal-segmented button {
+  border: 0;
+  border-radius: 0;
+  text-transform: capitalize;
+}
+
+.gcal-segmented .active {
+  background: #e8f0fe;
+  color: #1967d2;
+}
+
+.gcal-grid {
+  display: grid;
+  min-height: 0;
+}
+
+.gcal-grid-day {
+  grid-template-columns: 1fr;
+}
+
+.gcal-grid-week {
+  grid-template-columns: repeat(7, minmax(120px, 1fr));
+}
+
+.gcal-grid-month {
+  grid-template-columns: repeat(7, minmax(110px, 1fr));
+}
+
+.gcal-day {
+  border-right: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+  min-height: 146px;
+  padding: 8px;
+  overflow: hidden;
+}
+
+.gcal-day-header {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px;
+  color: #5f6368;
+  cursor: pointer;
+}
+
+.gcal-day-header strong {
+  color: #202124;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.gcal-events {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.gcal-event {
+  text-align: left;
+  background: #eef4ff;
+  border: 1px solid #1a73e8;
+  border-left-width: 4px;
+  border-radius: 6px;
+  padding: 7px;
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.gcal-event span,
+.gcal-event small {
+  font-size: 12px;
+  color: #5f6368;
+}
+
+.gcal-event strong {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gcal-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgb(32 33 36 / 30%);
+  padding: 24px;
+}
+
+.gcal-dialog {
+  width: min(560px, 100%);
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 12px 34px rgb(60 64 67 / 30%);
+  padding: 22px;
+  display: grid;
+  gap: 14px;
+}
+
+.gcal-title-input {
+  font-size: 22px;
+  border: 0;
+  border-bottom: 1px solid #dadce0;
+  padding: 8px 0;
+  outline: 0;
+}
+
+.gcal-dialog label {
+  display: grid;
+  gap: 5px;
+  font-size: 12px;
+  color: #5f6368;
+}
+
+.gcal-dialog input,
+.gcal-dialog select,
+.gcal-dialog textarea {
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  padding: 8px 10px;
+  color: #202124;
+}
+
+.gcal-dialog textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.gcal-dialog-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.gcal-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.gcal-dialog-actions .gcal-danger {
+  margin-right: auto;
+  color: #b3261e;
+}
+
+.gcal-dialog-actions .gcal-primary-button {
+  background: #1a73e8;
+  border-color: #1a73e8;
+  color: #fff;
+}
+
+@media (max-width: 760px) {
+  .gcal-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .gcal-sidebar {
+    border-right: 0;
+    border-bottom: 1px solid #dadce0;
+  }
+
+  .gcal-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gcal-grid-week,
+  .gcal-grid-month {
+    grid-template-columns: 1fr;
+  }
+
+  .gcal-dialog-row {
+    grid-template-columns: 1fr;
+  }
+}

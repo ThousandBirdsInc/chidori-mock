@@ -1,0 +1,303 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #181818;
+  background: #f3f5f8;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.sf-shell {
+  display: grid;
+  grid-template-columns: 244px 1fr;
+  min-height: 100vh;
+}
+
+.sf-sidebar {
+  background: #032d60;
+  color: #fff;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.sf-logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.sf-sidebar nav {
+  display: grid;
+  gap: 6px;
+}
+
+.sf-sidebar nav button {
+  display: flex;
+  justify-content: space-between;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 11px;
+  color: #d8e6fe;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sf-sidebar nav button.active,
+.sf-sidebar nav button:hover {
+  background: #0b5cab;
+  color: #fff;
+}
+
+.sf-user {
+  display: grid;
+  gap: 4px;
+  margin-top: auto;
+  font-size: 13px;
+  color: #d8e6fe;
+}
+
+.sf-user strong {
+  color: #fff;
+}
+
+.sf-secondary,
+.sf-primary {
+  border: 1px solid #747474;
+  border-radius: 6px;
+  padding: 8px 12px;
+  background: #fff;
+  color: #032d60;
+  cursor: pointer;
+}
+
+.sf-primary {
+  background: #0176d3;
+  border-color: #0176d3;
+  color: #fff;
+}
+
+.sf-main {
+  min-width: 0;
+  padding: 22px;
+  display: grid;
+  gap: 18px;
+}
+
+.sf-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #dddbda;
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+.sf-header p,
+.sf-detail-head p,
+.sf-query p {
+  margin: 0;
+  color: #706e6b;
+  font-size: 13px;
+}
+
+.sf-header h1,
+.sf-detail-head h2,
+.sf-query h2 {
+  margin: 2px 0 0;
+  font-size: 22px;
+  font-weight: 650;
+}
+
+.sf-workspace {
+  display: grid;
+  grid-template-columns: minmax(220px, 330px) 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.sf-list,
+.sf-detail,
+.sf-query {
+  background: #fff;
+  border: 1px solid #dddbda;
+  border-radius: 8px;
+}
+
+.sf-list {
+  display: grid;
+  overflow: hidden;
+}
+
+.sf-list button {
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid #ecebea;
+  background: #fff;
+  padding: 13px 14px;
+  display: grid;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.sf-list button.selected {
+  border-left: 4px solid #0176d3;
+  background: #eef4ff;
+}
+
+.sf-list span {
+  font-size: 13px;
+  color: #706e6b;
+}
+
+.sf-detail {
+  padding: 18px;
+  display: grid;
+  gap: 18px;
+}
+
+.sf-detail-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: start;
+}
+
+.sf-fields {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.sf-field {
+  border: 1px solid #ecebea;
+  border-radius: 6px;
+  padding: 10px;
+  display: grid;
+  gap: 5px;
+}
+
+.sf-field span,
+.sf-editor label {
+  color: #706e6b;
+  font-size: 12px;
+}
+
+.sf-field strong {
+  min-height: 20px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.sf-editor {
+  border-top: 1px solid #ecebea;
+  padding-top: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.sf-editor h3,
+.sf-related h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.sf-editor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.sf-editor label {
+  display: grid;
+  gap: 5px;
+}
+
+.sf-editor input,
+.sf-query textarea {
+  border: 1px solid #dddbda;
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+.sf-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.sf-related {
+  border-top: 1px solid #ecebea;
+  padding-top: 16px;
+  display: grid;
+  gap: 8px;
+}
+
+.sf-related p {
+  margin: 0;
+  color: #706e6b;
+}
+
+.sf-related button {
+  border: 1px solid #dddbda;
+  background: #fff;
+  border-radius: 6px;
+  padding: 9px 10px;
+  text-align: left;
+  display: grid;
+  gap: 2px;
+  cursor: pointer;
+}
+
+.sf-related span {
+  color: #706e6b;
+  font-size: 12px;
+}
+
+.sf-query {
+  padding: 16px;
+  display: grid;
+  gap: 10px;
+}
+
+.sf-query textarea {
+  width: 100%;
+  min-height: 76px;
+}
+
+.sf-query pre {
+  margin: 0;
+  padding: 12px;
+  background: #f3f5f8;
+  border-radius: 6px;
+  overflow: auto;
+  max-height: 300px;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .sf-shell,
+  .sf-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .sf-sidebar {
+    min-height: auto;
+  }
+
+  .sf-fields,
+  .sf-editor-grid {
+    grid-template-columns: 1fr;
+  }
+}
